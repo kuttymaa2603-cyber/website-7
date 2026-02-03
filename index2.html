@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Vibeygiftey</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css?family=Poppins" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+}
+
+/* ================= HEADER ================= */
+.header-wrapper{
+    border-bottom:1px solid #eee;
+}
+
+header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:14px 40px 6px;
+}
+
+.logo-box{
+    text-align:center;
+}
+
+.logo{
+    width:78px;
+    border-radius:50%;
+}
+
+.company-name{
+    font-family:'Pacifico', cursive;
+    font-size:22px;
+    margin-top:2px;
+}
+
+nav a{
+    margin:0 14px;
+    text-decoration:none;
+    color:#000;
+    font-weight:500;
+}
+
+/* ================= SEARCH ================= */
+.search-container{
+    display:flex;
+    justify-content:center;
+    padding:6px 0 12px;
+}
+
+.search-box{
+    position:relative;
+    width:360px;
+}
+
+.search-box input{
+    width:100%;
+    padding:10px 42px 10px 14px;
+    border:2px solid #F1C40F;
+    border-radius:12px;
+    outline:none;
+}
+
+.search-box i{
+    position:absolute;
+    right:16px;
+    top:50%;
+    transform:translateY(-50%);
+}
+
+/* ================= REGISTER ================= */
+.register-btn{
+    background:#F1C40F;
+    border:none;
+    padding:10px 28px;
+    border-radius:22px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+/* ================= HERO ================= */
+.hero{
+    height:420px;
+    background-image:url("bg-light.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    position:relative;
+    color:#fff;
+}
+
+/* overlay */
+.hero::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(
+        to right,
+        rgba(0,0,0,0.25),
+        rgba(0,0,0,0.75)
+    );
+}
+
+/* content */
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 520px;
+
+    /* CENTER THE CONTENT */
+    margin: 0 auto;              /* horizontal center */
+    text-align: center;          /* center text */
+     
+
+
+    
+    /* optional: center vertically if hero is flex */
+
+  
+}
+
+/* heading */
+.hero-content h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+/* paragraph */
+.hero-content p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 22px;
+    opacity: 0.95;
+}
+
+/* buttons */
+.hero-buttons{
+    display:flex;
+    align-items:center;
+    gap:22px;
+}
+
+.explore-btn{
+    background:#F1C40F;
+    border:none;
+    padding:11px 26px;
+    border-radius:24px;
+    font-size:14px;       /* 🔥 FIX */
+    font-weight:600;
+    letter-spacing:0.2px;
+    cursor:pointer;
+}
+
+.enquiry-link{
+    color:#fff;
+    font-size:15px;
+    text-decoration:underline;
+    font-weight:500;
+}
+
+/* ================= REVIEWS ================= */
+.review-wrap{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    margin-top:26px;
+    justify-content: flex-end; 
+}
+
+.review-avatars{
+    display:flex;
+    align-items:center;
+}
+
+.review-avatars img{
+    width:36px;
+    height:36px;
+    border-radius:50%;
+    border:2px solid #fff;
+    margin-left:-12px;
+}
+
+.review-plus{
+    width:36px;
+    height:36px;
+    background:#F1C40F;
+    color:#000;
+    font-weight:700;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-left:-12px;
+}
+
+.review-text{
+    font-size:13.5px;
+    line-height:1.3;
+    text-align: left;   /* keeps text readable */
+}
+
+.review-text strong{
+    font-size:14.5px;
+}
+
+/* ================= WHY CHOOSE US ================= */
+.why-choose{
+    padding:80px 6%;
+    text-align:center;
+    background:#fff;
+}
+
+.why-choose h2{
+    font-size:34px;
+    font-weight:700;
+    margin-bottom:60px;
+    color:#000;
+}
+
+/* grid */
+.why-grid{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:40px;
+}
+
+/* card */
+.why-card{
+    flex:1;
+    max-width:240px;
+    margin:0 auto;
+}
+
+/* image */
+.why-card img{
+    width:100%;
+    height:260px;
+    object-fit:cover;
+    border-radius:28px;
+    display:block;
+    margin-bottom:18px;
+}
+
+/* text */
+.why-card p{
+    font-size:16px;
+    font-weight:500;
+    color:#000;
+}
+
+
+/* ================= FOOTER ================= */
+footer{
+    background:#F1C40F;
+    padding:30px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+}
+
+.footer-logo{
+    text-align:center;
+}
+
+footer img{
+    width:90px;
+    border-radius:50%;
+    cursor:pointer;
+}
+
+footer img:hover{
+    animation:flicker 0.15s infinite;
+}
+
+footer ul{
+    list-style:none;
+}
+
+footer li{
+    margin-bottom:8px;
+}
+
+.footer-icons i{
+    font-size:20px;
+    margin-right:10px;
+    cursor:pointer;
+}
+
+.copyright{
+    text-align:center;
+    margin:18px 0;
+    font-size:14px;
+}
+
+@media(max-width:900px){
+    .why-grid{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .why-card{
+        max-width:280px;
+    }
+}
+
+*{
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+body{
+    margin:0;
+    background:#fff;
+    color:#000;
+}
+
+/* ================= COMMON ================= */
+.section{
+    width:100%;
+    padding:70px 6%;
+}
+.section h2{
+    text-align:center;
+    font-size:34px;
+    margin-bottom:50px;
+}
+
+/* ================= FEATURED COLLECTIONS ================= */
+.cards{
+    display:flex;
+    gap:30px;
+    justify-content:center;
+}
+.card{
+    width:260px;
+    border:1.5px solid #000;
+    border-radius:20px;
+    padding:18px;
+    text-align:center;
+    position:relative;
+}
+.card img{
+   /* width:100%;
+    border-radius:16px; */
+    width:100%;
+    height:180px;          /* 🔥 control image height */
+    object-fit:cover;     /* 🔥 crop image instead of stretching */
+    border-radius:16px;
+}
+
+
+.heart{
+    position:absolute;
+    top:20px;
+    right:20px;
+    width:32px;
+    height:32px;
+    background:#fff;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border:1px solid #f1c40f;
+    color:#f1c40f;
+    font-size:18px;
+}
+.card h4{
+    margin:16px 0 6px;
+    font-size:16px;
+}
+.price{
+    color:#ff5722;
+    font-size:14px;
+    margin-bottom:14px;
+}
+.card-buttons{
+    display:flex;
+    gap:10px;
+    justify-content:center;
+}
+.card-buttons button{
+    padding:6px 14px;
+    border-radius:20px;
+    font-size:13px;
+    cursor:pointer;
+}
+.shop{
+    background:#f1c40f;
+    border:none;
+}
+.custom{
+    background:#fff;
+    border:1px solid #999;
+}
+
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:#fff;
+}
+
+/* ===== OFFER SECTION ===== */
+.offer-section{
+    padding:60px 80px;
+    display:flex;
+    justify-content:center;  /* 🔥 centers whole block */
+}
+
+.offer-top{
+    text-align:center;
+    font-size:26px;
+    font-weight:600;
+    margin-bottom:40px;
+}
+
+/* main layout */
+.offer{
+    max-width:1200px;        /* 🔥 controls total width */
+    width:100%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between; /* 🔥 image stays right */
+    gap:40px;
+}
+
+
+/* ================= OFFER SECTION ================= */
+
+.offer-section{
+    padding:60px 80px;
+}
+
+/* top heading */
+.offer-top{
+    text-align:center;
+    font-size:22px;
+    font-weight:600;
+    margin-bottom:40px;
+}
+
+/* main layout */
+.offer{
+    display:flex;
+    align-items:center;
+    justify-content:flex-start; 
+    gap:40px;    
+   /* justify-content:space-between;*/
+    
+}
+
+/* LEFT CONTENT */
+.offer-text{
+    max-width:720px;
+}
+
+/* MAIN HEADING — FIXED EXACTLY */
+.offer-text h1{
+    display:flex;
+    align-items:center;
+    gap:24px;               /* spacing between words */
+    font-size:48px;         /* matches Image-1 */
+    font-weight:800;
+    margin-bottom:24px;
+    white-space:nowrap;     /* 🔥 keeps all text in ONE line */
+}
+
+/* colors */
+.offer-text .black{
+    color:#000;
+}
+
+.offer-text .yellow{
+    color:#f1c40f;
+}
+
+.offer-text .red{
+    color:#ff5722;
+}
+
+/* quote */
+.offer-text h3{
+    font-size:20px;
+    font-weight:600;
+    margin-bottom:14px;
+}
+
+/* paragraph */
+.offer-text p{
+    font-size:18px;
+    line-height:1.7;
+    color:#000;
+    font-weight:400; 
+     max-width:520px
+}
+
+/* RIGHT IMAGE */
+.offer-image{
+    width:320px;
+    height:320px;
+    border-radius:50%;
+    overflow:hidden;
+    flex-shrink:0;          /* 🔥 prevents image from shrinking */
+}
+
+.offer-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#fff;
+    padding:40px 20px;
+}
+
+/* ================= TITLE ================= */
+.faq-title{
+    text-align:center;
+    font-size:36px;
+    font-weight:700;
+    margin-bottom:30px;
+}
+
+/* ================= FAQ CONTAINER ================= */
+.faq-container{
+    max-width:900px;
+    margin:auto;
+    border:2px solid #f2b705;
+    border-radius:12px;
+    overflow:hidden;
+}
+
+/* ================= FAQ ITEM ================= */
+.faq-item{
+    border-bottom:2px solid #f2b705;
+}
+
+.faq-item:last-child{
+    border-bottom:none;
+}
+
+/* ================= QUESTION ================= */
+.faq-question{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px;
+    cursor:pointer;
+}
+
+.faq-question h3{
+    font-size:20px;
+    font-weight:700;
+}
+
+/* ================= ICON ================= */
+.icon{
+    font-size:22px;
+    transition:transform 0.3s ease;
+}
+
+/* ================= ANSWER ================= */
+.faq-answer{
+    max-height:0;
+    overflow:hidden;
+    transition:max-height 0.4s ease;
+}
+
+.faq-answer p{
+    padding:0 25px 25px;
+    font-size:16px;
+    line-height:1.6;
+    color:#333;
+}
+
+/* ================= ACTIVE STATE ================= */
+.faq-item.active .faq-answer{
+    max-height:300px;
+}
+
+.faq-item.active .icon{
+    transform:rotate(180deg);
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<div class="header-wrapper">
+<header>
+    <div class="logo-box">
+        <img src="leftlogo.png" class="logo">
+        <div class="company-name">Vibeygiftey</div>
+    </div>
+
+    <nav>
+        <a href="#"><b>Home</b></a>
+        <a href="#"><b>Categories</b></a>
+        <a href="#"><b>Gallery</b></a>
+        <a href="#"><b>Blogs</b></a>
+        <a href="#"><b>Contact us<b></a>
+        <a href="#"><b>About us</b></a>
+    </nav>
+
+    <button class="register-btn">Register</button>
+</header>
+
+<div class="search-container">
+    <div class="search-box">
+        <input type="text" placeholder="Search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+    </div>
+</div>
+</div>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="hero">
+  <div class="hero-content">
+    <h1>Wrapped with Love</h1>
+
+    <p>
+      Every gift tells a story — add your personal touch with thoughtful
+      wrapping and heartfelt notes
+    </p>
+
+    <div class="hero-buttons">
+      <button class="explore-btn">Explore now</button>
+      <a href="#" class="enquiry-link">Enquiry</a>
+    </div>
+
+    <div class="review-wrap">
+      <div class="review-avatars">
+        <img src="review1.jpg">
+        <img src="review2.jpg">
+        <img src="review3.jpg">
+        <img src="review4.jpg">
+        <div class="review-plus">+</div>
+      </div>
+
+      <div class="review-text">
+        <strong>4.9k Ratings+</strong><br>
+        Trusted by 50k customers
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why-choose">
+    <h2>Why Choose Us</h2>
+
+    <div class="why-grid">
+        <div class="why-card">
+            <img src="Christmas Gift Wrapping Ideas – 18 Creative Ways… 1.png" alt="Curated Gifts">
+            <p>Curated Gift Collections</p>
+        </div>
+
+        <div class="why-card">
+            <img src="This Night Lights item by ARTOPSHK has 3088… 2.png" alt="Personalization">
+            <p>Personalization options</p>
+        </div>
+
+        <div class="why-card">
+            <img src="🚚✨ “Fantastic delivery service!” – Manmohan… 2.png" alt="Delivery">
+            <p>Fast &amp; Reliable Delivery</p>
+        </div>
+
+        <div class="why-card">
+            <img src="Qr code scanning with characters _ Premium Vector 2.png" alt="Payments">
+            <p>Easy &amp; Secure Payments</p>
+        </div>
+    </div>
+</section>
+
+
+<script>
+let isLight = true;
+setInterval(() => {
+    const hero = document.getElementById("hero");
+    hero.style.backgroundImage = isLight
+        ? "url('bg-darkest.png')"
+        : "url('bg-light.jpg')";
+    isLight = !isLight;
+}, 400);
+
+
+</script>
+
+<!-- ================= FEATURED COLLECTIONS ================= -->
+<section class="section">
+<h2>Featured collections</h2>
+
+<div class="cards">
+    <div class="card">
+        <div class="heart">♡</div>
+        <img src="image 57.png">
+        <h4>The Picture Frame set</h4>
+        <div class="price">Rs:1000 Per Package</div>
+        <div class="card-buttons">
+            <button class="shop">Shop now</button>
+            <button class="custom">Customize</button>
+        </div>
+    </div>
+
+
+    <div class="card">
+        <div class="heart">♡</div>
+        <img src="image 53.png">
+        <h4>The Picture Frame set</h4>
+        <div class="price">Rs:1000 Per Package</div>
+        <div class="card-buttons">
+            <button class="shop">Shop now</button>
+            <button class="custom">Customize</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="heart">♡</div>
+        <img src="image 57.png">
+        <h4>The Picture Frame set</h4>
+        <div class="price">Rs:1000 Per Package</div>
+        <div class="card-buttons">
+            <button class="shop">Shop now</button>
+            <button class="custom">Customize</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="heart">♡</div>
+        <img src="image 57.png">
+        <h4>The Picture Frame set</h4>
+        <div class="price">Rs:1000 Per Package</div>
+        <div class="card-buttons">
+            <button class="shop">Shop now</button>
+            <button class="custom">Customize</button>
+        </div>
+    </div>
+</div>
+</section>
+
+<!-- ================= OFFERSECTION ================= -->
+
+<section class="offer-section">
+
+    <div class="offer-top">
+        Special offer & discounts
+    </div>
+
+    <div class="offer">
+        
+        <div class="offer-text">
+            <h1>
+                <span class="black">SEASON</span>
+                <span class="yellow">COLLECTIONS </span>
+                <span class="black">GET</span>
+                <span class="red"> 30%</span>
+            </h1>
+
+            <h3>"Unwrap the Joy – Special Offers Just for You!"</h3>
+
+            <p>
+                Celebrate every moment with thoughtful gifts at irresistible prices.
+                Discover handpicked treasures for every occasion – now on
+                limited-time discount!
+            </p>
+        </div>
+
+        <div class="offer-image">
+            <img src="image 8.png" alt="Special Offer">
+        </div>
+
+    </div>
+</section>
+
+<h1 class="faq-title">Frequently Asked Questions</h1>
+
+<div class="faq-container">
+
+    <!-- FAQ 1 -->
+    <div class="faq-item active">
+        <div class="faq-question">
+            <h3>1. What types of gifts do you offer?</h3>
+            <span class="icon">⌄</span>
+        </div>
+        <div class="faq-answer">
+            <p>
+                We offer a wide range of gifts for all occasions—birthdays, anniversaries,
+                weddings, corporate events, and more. Our collection includes personalized items,
+                luxury hampers, home décor, custom keepsakes, and curated gift boxes.
+            </p>
+        </div>
+    </div>
+
+    <!-- FAQ 2 -->
+    <div class="faq-item">
+        <div class="faq-question">
+            <h3>2. Do you offer gift wrapping or personalized messages?</h3>
+            <span class="icon">⌄</span>
+        </div>
+        <div class="faq-answer">
+            <p>
+                Yes! We offer free gift wrapping and the option to include a personalized message
+                with every order. Simply select the option during checkout.
+            </p>
+        </div>
+    </div>
+
+    <!-- FAQ 3 -->
+    <div class="faq-item">
+        <div class="faq-question">
+            <h3>3. How long does delivery take?</h3>
+            <span class="icon">⌄</span>
+        </div>
+        <div class="faq-answer">
+            <p>
+                Delivery times vary depending on your location and the product. Standard shipping
+                usually takes 3–7 business days, while express shipping is available for 1–3 day
+                delivery. Custom or personalized items may take an additional 1–2 days.
+            </p>
+        </div>
+    </div>
+
+</div>
+
+<script>
+const faqItems = document.querySelectorAll('.faq-item');
+
+faqItems.forEach(item => {
+    const question = item.querySelector('.faq-question');
+
+    question.addEventListener('click', () => {
+        // close others
+        faqItems.forEach(i => {
+            if(i !== item){
+                i.classList.remove('active');
+            }
+        });
+        // toggle current
+        item.classList.toggle('active');
+    });
+});
+</script>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+    <div class="footer-logo">
+        <img src="leftlogo.png">
+        <div class="company-name">Vibeygiftey</div>
+    </div>
+
+    <ul>
+        <li>Customer Service</li>
+        <li>My Account</li>
+        <li>Checkup</li>
+        <li>FAQ</li>
+        <li>Return</li>
+    </ul>
+
+    <ul>
+        <li>Company</li>
+        <li>About us</li>
+        <li>Blogs</li>
+        <li>Contact us</li>
+        <li>Career</li>
+    </ul>
+
+    <ul>
+        <li>Our Information</li>
+        <li>Privacy</li>
+        <li>Terms & Condition</li>
+        <li>Customer Feedback</li>
+    </ul>
+
+    <div>
+        <p>Mobile: 123-456-789</p>
+        <p>Email: vibeygif@gmail.com</p>
+        <p>Address: 12, North City-001</p>
+        <div class="footer-icons">
+            <i class="fa-brands fa-whatsapp"></i>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+        </div>
+    </div>
+</footer>
+
+<div class="copyright">
+    © 2025 Giftey.co. All rights reserved<br>
+    <b>Terms & Conditions | Privacy Policy</b>
+</div>
+
+<script>
+function openModal(){
+    document.getElementById("modal").style.display="flex";
+}
+
+function showSignup(){
+    loginBox.style.display="none";
+    signupBox.style.display="block";
+}
+
+function showLogin(){
+    signupBox.style.display="none";
+    loginBox.style.display="block";
+}
+
+function login(){
+    document.getElementById("modal").style.display="none";
+    document.querySelector(".register-btn").style.display="none";
+    document.querySelector(".user-icons").style.display="block";
+    alert("Login Successful");
+}
+</script>
+
+
+
+</body>
+</html>
